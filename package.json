@@ -1,0 +1,29 @@
+{
+  "name": "com.proofverse.grok-unity",
+  "version": "0.1.0",
+  "displayName": "Grok for Unity (ProofVerse)",
+  "description": "A lightweight SDK to call Grok API from Unity (C#). Includes runtime client, ScriptableObject settings, sample, and basic editor UI.",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "license": "MIT",
+  "author": {
+    "name": "ProofVerse",
+    "email": "hello@proofverse.example",
+    "url": "https://example.com"
+  },
+  "keywords": [
+    "AI",
+    "Grok",
+    "LLM",
+    "HTTP",
+    "SDK"
+  ],
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Quickstart",
+      "description": "Minimal usage example.",
+      "path": "Samples~/Quickstart"
+    }
+  ]
+}
